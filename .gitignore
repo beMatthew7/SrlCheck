@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+
+# Data files
+data/
+backend/data/
+
+# Python
+backend/venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Lock files
+package-lock.json
+bun.lock
+
+# IDE
+.vscode/
+.idea/
+
+# Build output
+dist/
+build/
+
+# Environment
+.env
+.env.local
+.env.*.local
